@@ -1,0 +1,1 @@
+[Korpus der germ. schwachen Verben mit unregelmäßiger Variation des Dentalsuffixes - getrennte Tabellen.ods](https://github.com/henrike-94/Masterarbeit/files/10143803/Korpus.der.germ.schwachen.Verben.mit.unregelmassiger.Variation.des.Dentalsuffixes.-.getrennte.Tabellen.ods)
