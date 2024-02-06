@@ -12,3 +12,4 @@
 | 75%   |                    0        |                      0        |               0         |                   0        |                     0        |              0         |
 | max   |                    1        |                      2        |               1         |                   1        |                     2        |              1         |
 
+![Boxplot Kenndaten](https://github.com/henrike-94/Masterarbeit/assets/53818858/30cfaaa7-7848-452c-984f-7f3172b6648f)
